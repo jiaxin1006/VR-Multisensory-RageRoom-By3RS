@@ -229,7 +229,7 @@ public class SerialReceiver : MonoBehaviour
         // COM5：氣球馬達 Arduino
         // ==========================
 
-        else if (serialmanager.Port == "COM5")
+        else if (serialmanager.Port == "COM4")
         {
             // 保留原本 Console 顯示功能
             // 不觸發幫浦的注水流程
